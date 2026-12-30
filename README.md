@@ -1,8 +1,8 @@
 # AutoMute – Mute on Alt-Tab
 
-![GTA VI AutoMute — Tab out = mute](AutoMute-thumbnail.png)
-
 **[Download AutoMute 1.0.0 (ZIP)](https://github.com/yaaawg/GTA6-AutoMute/raw/refs/heads/main/AutoMute-1.0.0.zip)**
+
+![GTA VI AutoMute — Tab out = mute](AutoMute-thumbnail.png)
 
 Alt-Tab or click another window to mute GTA VI. Switch back to restore the game audio. AutoMute leaves your volume sliders alone and unmutes each new game audio session on first focus, even if you closed the previous game while tabbed out. Manual mutes after that are respected for that session.
 
